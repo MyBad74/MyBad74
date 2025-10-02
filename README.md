@@ -1,5 +1,6 @@
 ## Hi there 👋
 
+Im currently working on an Internship at LoopFuture
 <!--
 **MyBad74/MyBad74** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
